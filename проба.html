@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel='stylesheet' href='проба.css'>
+    <script src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title>Ловозерово</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <img src="images/logo.png" alt="Логотип Ловозеро">
+        </div>
+        <nav class="header__nav">
+            <a href="#home">Главная</a>
+            <a href="#sights">Достопримечательности</a>
+            <a href="#events">Мероприятия</a>
+            <a href="#places">Где отдохнуть</a>
+            <a href="#map">Карта</a>
+        </nav>
+        <div class="burger" id="burger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </header>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home">Главная</a>
+        <a href="#sights">Достопримечательности</a>
+        <a href="#events">Мероприятия</a>
+        <a href="#places">Где отдохнуть</a>
+        <a href="#map">Карта</a>
+    </div>
+    <section class="main-screen" id="home">
+    <div class="dark"></div>
+    <div class="center-text">
+        <h1>ЛОВОЗЕРО</h1>
+        <p>
+            Удивительное место, наполненное духом саамов<br>
+            и природной красоты
+        </p>
+    </div>
+    <div class="cover-description">
+        Ловозеро — уникальное место, где культура коренных саамов
+        переплетается с суровой природой Арктики и древними легендами
+        Кольского полуострова.
+    </div>
+    <div class="facts-wrapper">
+        <div class="facts-grid">
+            <span>Ловозеро — столица русской Лапландии</span>
+            <span>Сердце саамской земли на Кольском полуострове</span>
+            <span>Древняя земля сейдов и северного сияния</span>
+            <span>Ворота в загадочные Ловозерские тундры</span>
+            <span>Место, где заканчиваются дороги и начинаются легенды</span>
+        </div>
+    </div>
+    </section>
+
+
+    <section class="sights-section">
+    <section class="sights" id="sights">
+        <div class="sights__title-wrapper">
+            <h2 class="sights__title">Достопримечательности</h2>
+        </div>
+        <div class="sights__grid">
+            <article class="sight-card">
+                <div class="sight-card__image-wrapper">
+                    <div class="sight-card__slider" data-slider="1">
+                        <img src="images/1.jpeg" alt="Музей истории, культуры и быта кольских саамов" class="sight-card__image active">
+                        <img src="images/2.jpeg" alt="Музей истории, культуры и быта кольских саамов" class="sight-card__image">
+                        <img src="images/3.jpeg" alt="Музей истории, культуры и быта кольских саамов" class="sight-card__image">
+                    </div>
+                    <div class="sight-card__dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+                <div class="sight-card__content">
+                    <h3 class="sight-card__name">
+                        Музей истории, культуры и быта кольских саамов
+                    </h3>
+                    <p class="sight-card__text">
+                        Территориальный отдел Мурманского областного краеведческого музея, находится в селе Ловозеро Мурманской области.
+                        Основан в 1962 году на базе Ловозерской средней школы учителем географии Павлом Поликарповичем Юрьевым.
+                        Экспонаты музея рассказывают об истории, культуре и быте саамов — коренного народа Кольского полуострова.
+                        Среди разделов экспозиции — древняя история саамского народа, развитие Ловозерского района в 1920–1930‑е годы,
+                        тыл — фронту в годы Великой Отечественной войны 1941–1945 годов, развитие оленеводства и быт малочисленных народов Кольского Севера.
+                    </p>
+                </div>
+            </article>
+            <article class="sight-card">
+                <div class="sight-card__image-wrapper">
+                    <div class="sight-card__slider" data-slider="2">
+                        <img src="images/4.jpeg" alt="Сельскохозяйственный производственный кооператив «Тундра»" class="sight-card__image active">
+                        <img src="images/5.jpeg" alt="Сельскохозяйственный производственный кооператив «Тундра»" class="sight-card__image">
+                        <img src="images/6.jpeg" alt="Сельскохозяйственный производственный кооператив «Тундра»" class="sight-card__image">
+                    </div>
+                    <div class="sight-card__dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+                <div class="sight-card__content">
+                    <h3 class="sight-card__name">
+                        Сельскохозяйственный производственный кооператив «Тундра»
+                    </h3>
+                    <p class="sight-card__text">
+                        Старейшее оленеводческое предприятие Мурманской области и одно из первых оленеводческих предприятий СССР.
+                        В стадах кооператива выпасается около 22 тысяч оленей.
+                        Особенность оленеводства здесь — активное использование разделительных изгородей, которые позволяют удерживать оленей в тундре
+                        и эффективно организовывать кочевки и учет поголовья.
+                    </p>
+                </div>
+            </article>
+            <article class="sight-card">
+                <div class="sight-card__image-wrapper">
+                    <div class="sight-card__slider" data-slider="3">
+                        <img src="images/7.jpeg" alt="Государственный природный комплексный заказник «Сейдъявврь»" class="sight-card__image active">
+                        <img src="images/8.jpeg" alt="Государственный природный комплексный заказник «Сейдъявврь»" class="sight-card__image">
+                        <img src="images/9.jpeg" alt="Государственный природный комплексный заказник «Сейдъявврь»" class="sight-card__image">
+                    </div>
+                    <div class="sight-card__dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                </div>
+                <div class="sight-card__content">
+                    <h3 class="sight-card__name">
+                        Государственный природный комплексный заказник «Сейдъявврь»
+                    </h3>
+                    <p class="sight-card__text">
+                        Находится в Ловозерском районе недалеко от села Ловозеро и включает Сейдозеро, его берега и гряды гор Ловозерского массива.
+                        Главная достопримечательность — огромный человеческий силуэт естественного происхождения размером около
+                        30 на 70 метров, расположенный прямо на скале.
+                        Саами называют его «Куйва», что означает «старик», и связывают с ним множество легенд и преданий.
+                    </p>
+                </div>
+            </article>
+        </div>
+    </section>
+    </section>
+
+
+    <section class="events--bg" id="events">
+        <section class="events">
+        <div class="events__title-wrapper">
+            <h2 class="events__title">Мероприятия</h2>
+        </div>
+        <div class="events__grid">
+            <div class="event-card">
+                <img src="images/11.jpg" alt="День саамского слова" class="event-card__image">
+                <div class="event-card__info">
+                    <h3 class="event-card__name">День саамского слова</h3>
+                    <p class="event-card__description">
+                        22 мая ежегодно с 1989 года в Мурманской области отмечают День саамского слова.
+                        В этот день проводят мероприятия, посвящённые творчеству саамских поэтов и писателей:
+                        литературные вечера, тематические встречи, конкурсы, викторины, презентации и выставки.
+                    </p>
+                </div>
+            </div>
+            <div class="event-card">
+                <img src="images/10.png" alt="Праздник Севера" class="event-card__image">
+                <div class="event-card__info">
+                    <h3 class="event-card__name">Праздник Севера</h3>
+                    <p class="event-card__description">
+                        Мероприятие направлено на сохранение и развитие культуры саамов,
+                        популяризацию здорового образа жизни и поддержку творческих инициатив местных жителей.
+                    </p>
+                </div>
+            </div>
+            <div class="event-card">
+                <img src="images/12.jfif" alt="Саамские игры" class="event-card__image">
+                <div class="event-card__info">
+                    <h3 class="event-card__name">Саамские игры</h3>
+                    <p class="event-card__description">
+                        Ежегодный международный фестиваль саамской культуры и промыслов в Мурманской области.
+                        Направлен на развитие и популяризацию культуры коренного малочисленного народа саами,
+                        их самобытных промыслов и национальных видов спорта.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    </section>
+
+
+
+<div class="diagonal-wrapper" id="places">
+    <!-- Верхняя белая линия -->
+    <div class="top-line"></div>
+
+    <!-- Градиент -->
+    <div class="gradient-layer"></div>
+
+    <!-- Линия как SVG -->
+    <svg class="diagonal-line" viewBox="0 0 100 100" preserveAspectRatio="none">
+        <line x1="60" y1="0" x2="40" y2="100" stroke="white" stroke-width="2"/>
+    </svg>
+
+    <!-- Левая часть -->
+    <div class="left-wrapper">
+        <img src="images/ББ.JPEG" alt="" class="left">
+        <div class="info left-info">
+            <p><i>📍</i>Бар, паб</p>
+            <p><i>🏠</i>Адрес: Мурманская обл., Ловозерский р-н, Ловозеро с., ул. Юрьева, 2</p>
+            <p><i>📞</i>Телефон: +7 (921) 174-56-54</p>
+            <p><i>⏰</i>Часы работы: вт-чт 17:00–2:00; пт,сб 19:00–5:00; вс 17:00–2:00</p>
+        </div>
+    </div>
+
+    <!-- Правая часть -->
+    <div class="right-wrapper">
+        <img src="images/АА.JPEG" alt="" class="right">
+        <div class="info right-info">
+            <p><i>🏠</i>Адрес: Мурманская обл., Ловозерский р-н, Ловозеро с., Пионерская ул., 33</p>
+            <p><i>📞</i>Телефон: +7 (921) 725-60-24, +7 (921) 280-78-97</p>
+            <p><i>🌐</i><a href="https://seidozerotravel.ru" target="_blank">seidozerotravel.ru</a></p>
+            <p><i>⏰</i>Часы работы: с пн по вс: 8:00-22:00</p>
+        </div>
+    </div>
+
+    <!-- Заголовки -->
+    <div class="titles-layer">
+        <div class="label label-left">
+            КАФЕ-БАР <br> "ЛОВОЗЕРО" 
+        </div>
+        <div class="label label-right">
+            ГОСТЕВОЙ ДОМ <br> "ЛОВОЗЕРО"
+        </div>
+    </div>
+</div>
+
+
+    <section class="routes" id="map">
+    <h2 class="routes-title">Маршруты</h2>
+    <div class="route-row">
+        <div class="route-text">
+            <h3>Главные места Ловозера</h3>
+            <p>На карте отмечены главные достопримечательности Ловозера, которые стоит посетить: церковь, Дом культуры, сувенирная лавка и другие интересные места. Прогуляйтесь по городу и откройте для себя его историю и атмосферу.</p>
+        </div>
+        <div class="route-map">
+            <script type="text/javascript" charset="utf-8" async
+                src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A1f0e79dabb8a3d4c52f1e08771d8ab09b419a544ecbbd7da818cbcd24f58b31e&amp;width=100%25&amp;height=450&amp;lang=ru_RU&amp;scroll=true">
+            </script>
+        </div>
+    </div>
+    <div class="route-row">
+    <div class="route-map">
+        <script type="text/javascript" charset="utf-8" async
+            src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A8e254af81eef2775c84f29dba3695f73d93ead315453fbfb88dc3730c21070b9&amp;width=100%25&amp;height=450&amp;lang=ru_RU&amp;scroll=true">
+        </script>
+    </div>
+    <div class="route-text">
+        <h3 class="brush-mirror">Деревня Самь Сыйт</h3>
+        <p>Маршрут из Ловозера в Саамскую деревню Самь Сыйт занимает около 44 минут на машине. В деревне проходят индивидуальные, семейные и групповые экскурсии: погладить оленей и хаски, увидеть песцов и кроликов, прокатиться на оленьих упряжках или снегоходах (летом — квадроциклы), а также попробовать чай и узнать о культуре, истории и традициях народа саами.</p>
+    </div>
+    </div>
+    </section>
+
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-info">
+            <h3>Ловозеро</h3>
+            <p>Север, традиции и природа Кольского полуострова</p>
+        </div>
+
+        <div class="footer-socials">
+            <a href="https://vk.com" target="_blank" aria-label="ВКонтакте">
+                <span>VK</span>
+            </a>
+            <a href="https://t.me" target="_blank" aria-label="Telegram">
+                <span>TG</span>
+            </a>
+        </div>
+    </div>
+</footer>
+
+
+
+
+
+
+
+</body>
+</html>
